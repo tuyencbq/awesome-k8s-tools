@@ -4,7 +4,7 @@
 
 ## Addition & Subtraction Practice (0-10)
 
-Run `python3 math_game.py` for a lightweight CLI game that drills addition and subtraction problems with operands between 0 and 10. Adjust the session with flags such as `--rounds 20`, `--operations add`, or `--allow-negative` when you want extra variety.
+Run `python3 math_game.py` or `node math_game.js` for lightweight CLI games that drill addition and subtraction problems with operands between 0 and 10. Adjust the session with flags such as `--rounds 20`, `--operations add`, or `--allow-negative` when you want extra variety; both scripts support these toggles.
 ### [Kubernetes](https://github.com/kubernetes/kubernetes) [⭐️](https://github.com/kubernetes/kubernetes/stargazers) 104.1K [🚀](https://github.com/kubernetes/kubernetes/network/members) 38.6K [💥](https://github.com/kubernetes/kubernetes/issues) 2.9K 🪪  Apache License 2.0
 *Production-Grade Container Scheduling and Management*
 

@@ -4,4 +4,4 @@
 
 ## Addition & Subtraction Practice (0-10)
 
-Run `python3 math_game.py` for a lightweight CLI game that drills addition and subtraction problems with operands between 0 and 10. Adjust the session with flags such as `--rounds 20`, `--operations add`, or `--allow-negative` when you want extra variety.
+Run `python3 math_game.py` or `node math_game.js` for lightweight CLI games that drill addition and subtraction problems with operands between 0 and 10. Adjust the session with flags such as `--rounds 20`, `--operations add`, or `--allow-negative` when you want extra variety; both scripts support these toggles.
